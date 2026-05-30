@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "32059277292",
+    "project_id": "weatherly-89b45",
+    "storage_bucket": "weatherly-89b45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32059277292:android:8ef258983586ae64f58ac9",
+        "android_client_info": {
+          "package_name": "com.example.weatherly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdHV3rwgNgDnvGGuHUSCnyUHLFykHuHEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
